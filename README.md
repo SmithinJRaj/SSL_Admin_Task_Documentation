@@ -346,7 +346,7 @@ server {
 
     # Requirement 2: Should print path: /
     location /server2/ {
-        proxy_pass http://127.0.0.1:3000/; # The trailing slash strips /server2/
+        proxy_pass http://127.0.0.1:8008/; # The trailing slash strips /server2/
         proxy_set_header Host $host;
     }
 
@@ -587,7 +587,7 @@ server {
 
     # 3. Server2 (Strip prefix)
     location /server2/ {
-        proxy_pass http://127.0.0.1:3000/; 
+        proxy_pass http://127.0.0.1:8008/;
         proxy_set_header Host $host;
     }
 
