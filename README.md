@@ -111,7 +111,7 @@ Now we enable the ufw using
 ```bash
 sudo ufw enable
 ```
-![alt text](screenshot_1775327712-3.png)
+![alt text](screenshot_1775327712.png)
 
 *Note: I have allowed port 22 since the hostel wifi blocks port 2222 and its a hassle to do this tasks purely on cellular netowrk. Rest of the port is the result of coming tasks*
 
@@ -280,7 +280,7 @@ server {
 
     # Requirement 2: Should print path: /
     location /server2/ {
-        proxy_pass http://127.0.0.1:3000/; # The trailing slash strips /server2/
+        proxy_pass http://127.0.0.1:8008/; # The trailing slash strips /server2/
         proxy_set_header Host $host;
     }
 
@@ -308,6 +308,8 @@ sudo systemctl reload nginx
 
 The website is available
 [here](https://52.230.96.163/sslopen)
+
+*Note: I have kept the tokens as the same ones as given in gitlab. That is token1 and token2*
 
 ### 2. Content Security Policy (CSP)
 
